@@ -1,3 +1,32 @@
+# Module 14 – BREAD Calculator
+
+A FastAPI calculator application with user authentication and Browse, Read, Edit, Add, and Delete functionality.
+
+## Run the Application
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:8000
+
+## Run Tests Locally
+
+```bash
+pip install -r requirements.txt
+python -m playwright install chromium
+```
+
+Run tests using a dedicated test database:
+
+```bash
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/fastapi_test_db" pytest -v --run-slow
+```
+
+## Docker Hub
+
+https://hub.docker.com/r/jdzzz7/module14
+
 # 📦 Project Setup
 
 ---
